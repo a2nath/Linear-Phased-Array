@@ -17,7 +17,7 @@ jobs:
       fail-fast: false
       matrix:
         project: [PhaseArray, CudaSolution]
-        os: [ubuntu-22.04, ubuntu-24.04, windows-2025]
+        os: [ubuntu-22.04, ubuntu-24.04, windows-2022]
         configuration: [Release, Debug]
 
     steps:
@@ -40,7 +40,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y build-essential git pkg-config ca-certificates \
             libx11-dev libxrandr-dev libxcursor-dev libudev-dev \
-            libfreetype-dev libgl1-mesa-dev libgl1-mesa-dri xvfb xauth
+            libfreetype-dev libgl1-mesa-dev libgl1-mesa-dri
 
       - name: Install CUDA 12.9.1
         if: matrix.project == 'CudaSolution'
@@ -51,6 +51,7 @@ jobs:
           sub-packages: ${{ runner.os == 'Windows' && '["nvcc", "cudart", "visual_studio_integration"]' || '["nvcc", "cudart-dev"]' }}
           log-file-suffix: ${{ matrix.os }}-${{ matrix.configuration }}.txt
 
+      # Configure the linux side for both CPU and GPU side ('debug' and 'release')
       - name: Configure Ubuntu
         if: runner.os == 'Linux'
         run: >-
@@ -58,6 +59,7 @@ jobs:
           -DPHASEARRAY_BUILD_CUDA=${{ matrix.project == 'CudaSolution' && 'ON' || 'OFF' }}
           -DBUILD_SHARED_LIBS=OFF
 
+      # Configure the windows side for both CPU and GPU side ('debug' and 'release')
       - name: Configure Windows
         if: runner.os == 'Windows'
         run: >-
@@ -66,36 +68,69 @@ jobs:
           -DPHASEARRAY_BUILD_CUDA=${{ matrix.project == 'CudaSolution' && 'ON' || 'OFF' }}
           -DBUILD_SHARED_LIBS=OFF
 
+      # Compile the windows side for both CPU and GPU side ('debug' and 'release')
       - name: Build ${{ matrix.project }} on Ubuntu
         if: runner.os == 'Linux'
         run: cmake --build build --target ${{ matrix.project }} --config ${{ matrix.configuration }} --parallel "$(nproc)"
 
+      # Compile the windows side for both CPU and GPU side ('debug' and 'release')
       - name: Build ${{ matrix.project }} on Windows
         if: runner.os == 'Windows'
         run: cmake --build build --target ${{ matrix.project }} --config ${{ matrix.configuration }} --parallel ([Environment]::ProcessorCount)
 
-      - name: Run JSON suite on Ubuntu
-        if: runner.os == 'Linux'
-        env:
-          LIBGL_ALWAYS_SOFTWARE: '1'
+      - name: Test numerical regression runner
+        if: matrix.project == 'PhaseArray' && matrix.os == 'ubuntu-24.04' && matrix.configuration == 'Release'
+        run: python -m unittest discover -s tests -p test_run_json_tests.py
+
+      # Hosted runners have no CUDA GPU. CUDA jobs compile CudaSolution;
+      # CPU jobs execute PhaseArray and compare its scheduled numerical output.
+      - name: Compare CPU JSON results on Ubuntu
+        if: runner.os == 'Linux' && matrix.project == 'PhaseArray'
         run: >-
-          xvfb-run -a python tests/run_json_tests.py
+          python tests/run_json_tests.py
           --executable build/bin/PhaseArray
           --output-dir build/test-results
+          --compare-baselines --sinr-tolerance 0.01
 
-      - name: Run JSON suite on Windows
-        if: runner.os == 'Windows'
+      # TODO (CUDA): route Linux CUDA jobs to a GPU-backed runner, for example
+      # job-level runs-on: [self-hosted, linux, x64, gpu].
+      # Verify CUDA headless controls, stdout compatibility and baseline tolerance
+      # before enabling this counterpart to the CPU comparison step.
+      # - name: Compare CUDA JSON results on Ubuntu
+      #   if: runner.os == 'Linux' && matrix.project == 'CudaSolution'
+      #   run: >-
+      #     python tests/run_json_tests.py
+      #     --executable build/bin/CudaSolution
+      #     --output-dir build/test-results
+      #     --compare-baselines --sinr-tolerance 0.01
+
+      - name: Compare CPU JSON results on Windows
+        if: runner.os == 'Windows' && matrix.project == 'PhaseArray'
         run: >-
           python tests/run_json_tests.py
           --executable build/bin/${{ matrix.configuration }}/PhaseArray.exe
           --output-dir build/test-results
+          --compare-baselines --sinr-tolerance 0.01
 
-      - name: Upload test results and configure log
+      # TODO (CUDA): route Windows CUDA jobs to a GPU-backed runner, for example
+      # job-level runs-on: [self-hosted, windows, x64, gpu].
+      # Verify CUDA headless controls, stdout compatibility and baseline tolerance
+      # before enabling this counterpart to the CPU comparison step.
+      # - name: Compare CUDA JSON results on Windows
+      #   if: runner.os == 'Windows' && matrix.project == 'CudaSolution'
+      #   run: >-
+      #     python tests/run_json_tests.py
+      #     --executable build/bin/${{ matrix.configuration }}/CudaSolution.exe
+      #     --output-dir build/test-results
+      #     --compare-baselines --sinr-tolerance 0.01
+
+      - name: Upload binaries, test results and configure log
         if: always()
         uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.project }}-${{ matrix.os }}-${{ matrix.configuration }}
           path: |
+            build/bin/
             build/test-results/
             build/CMakeFiles/CMakeConfigureLog.yaml
           if-no-files-found: warn
