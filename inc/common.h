@@ -376,8 +376,18 @@ struct PolarArray
 	Polar_Coordinates* data_ptr;
 	size_t array_size;
 
+	const size_t& size() const
+	{
+		return array_size;
+	}
+
 	void set(const size_t& size)
 	{
+		if (size == array_size)
+		{
+			return;
+		}
+
 		if (array_size)
 		{
 			data_ptr = (Polar_Coordinates*)realloc(data_ptr, size * sizeof(Polar_Coordinates));
@@ -389,8 +399,7 @@ struct PolarArray
 
 		if (data_ptr == NULL)
 		{
-			spdlog::error("Memory allocation failed");
-			throw std::runtime_error("Ask for less memory");
+			tee_error("Memory allocation failed with size=%u", size);
 		}
 
 		array_size = size;
