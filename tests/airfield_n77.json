@@ -1,8 +1,9 @@
 {
   "timeslot": 0,
   "area": [1000, 1000],
-  "plot": true,
-  "frequency": 1900000000.0,
+  "plot": false,
+  "gui": false,
+  "frequency": 3750000000,
   "bandwidth": 20000000.0,
   "symbolrate": 3840000.0,
   "blockpersymbol": 768,
@@ -12,11 +13,11 @@
   "mobile_stations": 15,
   "base_stations": 3,
   "sinr_limit_dB": 24,
-  "base_station_theta_c": [ 75, 90, 105 ],
+  "base_station_theta_c": [ 52.127347, 95.523837, 103.618697 ],
   "base_station_location": [
-    [250, 199],
-    [500, 180],
-    [750, 199]
+    [176, 191],
+    [475, 199],
+    [728, 189]
   ],
   "mobile_station_location": [
     [ 250, 500 ],
@@ -44,31 +45,31 @@
     [0, 200],
     [1000, 1000]
   ],
-  "antenna_count_limit": [ 6, 6, 6 ],
-  "base_station_antenna_counts": [ 5, 3, 5 ],
+  "antenna_count_limit": [ 10, 10, 10 ],
+  "base_station_antenna_counts": [ 4, 7, 10 ],
   "base_station_power_range_dBm": [ -30, 30 ],
   "base_station_scan_angle_range_deg": [ -90, 90 ],
-  "antenna_spacing": [ 0.3, 0.4, 0.3 ],
+  "antenna_spacing": [ 0.0474052122827126, 0.04170927675911429, 0.04325799219692874 ],
   "antenna_dims": [ 0.2, 0.4 ],
   "base_station_power_dBm_lut": [
-    [12, 9, 13],
-    [13, 10, 14],
-    [14, 9, 15],
-    [15, 10, 16],
-    [16, 11, 15]
+    [25, 20, 24],
+    [24, 21, 25],
+    [23, 20, 26],
+    [24, 21, 25],
+    [23, 20, 26]
   ],
   "base_station_scan_alpha_deg_lut": [
-    [41.5, 72.5, 6.5],
-    [-36.0, -79.5, -49.0],
-    [-74.5, 41.5, 80.5],
-    [54.0, -12.5, 69.0],
-    [-69.0, 12.0, -54.0]
+    [-45.13948, 15.159433, -58.213351],
+    [-78.084337, 8.44522, -6.693256],
+    [-17.895927, 58.419756, 49.581577],
+    [-4.406048, -90, 76.083031],
+    [-65.893555, 40.044501, 20.688311]
   ],
   "base_to_mobile_station_id_selection_lut": [
-    [ 2, 13, 11 ],
-    [ 8, 15, 5 ],
-    [ 1, 14, 6 ],
-    [ 7, 4, 10 ],
-    [ 9, 3, 12 ]
+    [ 8, 13, 4 ],
+    [ 7, 3, 5 ],
+    [ 9, 14, 12 ],
+    [ 10, 1, 6 ],
+    [ 2, 15, 11 ]
   ]
 }

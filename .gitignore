@@ -3,6 +3,8 @@
 *.lo
 *.o
 *.obj
+*.tmp
+~*
 
 # Precompiled Headers
 *.gch
@@ -53,3 +55,4 @@ GUI_Solution/
 Solution/.vs/
 Solution/x64/
 imgui.ini
+output*/
