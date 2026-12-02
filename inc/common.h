@@ -491,7 +491,8 @@ namespace rf_math
 		return output;
 	}
 
-	inline double watt2dBm(const double& lin)
+	template<class T>
+	inline T watt2dBm(const T& lin)
 	{
 		return lin2dB(lin) + 30;
 	}

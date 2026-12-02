@@ -8,11 +8,11 @@
       "Items": [
         {
           "Id": "2f55e1e7-4bc4-485a-b633-c8291ed564fa",
-          "Command": "-o tests/"
+          "Command": "-o tests"
         },
         {
           "Id": "cd1c4ce3-ade4-40cb-ad50-92d2f069d058",
-          "Command": "-f tests/init_test.json"
+          "Command": "-f tests\\airfield.json"
         }
       ]
     },
