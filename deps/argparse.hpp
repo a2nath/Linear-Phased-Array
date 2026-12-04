@@ -75,6 +75,14 @@ namespace argparse {
     template<typename T> std::string toString(const T &v) {
         if constexpr (has_ostream_operator<T>::value) {
             return static_cast<std::ostringstream &&>((std::ostringstream() << std::boolalpha << v)).str();       // https://github.com/stan-dev/math/issues/590#issuecomment-550122627
+        } else if constexpr (is_vector<T>::value) {
+            std::ostringstream output;
+            const char* separator = "";
+            for (const auto &value : v) {
+                output << separator << toString(value);
+                separator = ",";
+            }
+            return output.str();
         } else {
             return "unknown";
         }

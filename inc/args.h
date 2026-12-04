@@ -49,6 +49,16 @@ struct MultiData_Setup
 	MultiData_Setup() {}
 	MultiData_Setup(const std::vector<T>& input) : data(1, input) {}
 
+	friend std::ostream& operator<<(std::ostream& output, const MultiData_Setup& table)
+	{
+		const char* separator = "";
+		for (const auto& row : table.data)
+		{
+			output << separator << argparse::toString(row);
+			separator = " ";
+		}
+		return output;
+	}
 };
 
 template<class T>
@@ -262,6 +272,17 @@ struct Location_Setup
 
 			data.emplace_back(coordinates[0], coordinates[1]);
 		}
+	}
+
+	friend std::ostream& operator<<(std::ostream& output, const Location_Setup& locations)
+	{
+		const char* separator = "";
+		for (const auto& point : locations.data)
+		{
+			output << separator << point.x << ',' << point.y;
+			separator = " ";
+		}
+		return output;
 	}
 };
 
