@@ -1,0 +1,279 @@
+PID: 2288
+init args
+args built
+[2026-12-05 00:11:09.941] [info] 20261205_001109: arguments as follows:
+-----------------------
+Input JSON (before unit conversion): C:\Users\Obhi\Downloads\projects\Linear-Phased-Array\build\scenario-search-multiband\results-n41-seed43-75min\airfield_n41_20mhz\runs\020488-confirmation\input.json
+{
+  "timeslot": 0,
+  "area": [
+    1000,
+    1000
+  ],
+  "plot": false,
+  "gui": false,
+  "frequency": 2590000000,
+  "bandwidth": 20000000.0,
+  "symbolrate": 3840000.0,
+  "blockpersymbol": 768,
+  "antenna_height": 200,
+  "ms_grx_dB": -2,
+  "system_noise_dB": 5,
+  "mobile_stations": 15,
+  "base_stations": 3,
+  "sinr_limit_dB": 20,
+  "base_station_theta_c": [
+    68.867347,
+    81.133837,
+    103.258697
+  ],
+  "base_station_location": [
+    [
+      33,
+      196
+    ],
+    [
+      477,
+      199
+    ],
+    [
+      737,
+      195
+    ]
+  ],
+  "mobile_station_location": [
+    [
+      250,
+      500
+    ],
+    [
+      350,
+      500
+    ],
+    [
+      450,
+      500
+    ],
+    [
+      550,
+      500
+    ],
+    [
+      650,
+      500
+    ],
+    [
+      750,
+      500
+    ],
+    [
+      250,
+      600
+    ],
+    [
+      350,
+      600
+    ],
+    [
+      450,
+      600
+    ],
+    [
+      550,
+      600
+    ],
+    [
+      650,
+      600
+    ],
+    [
+      750,
+      600
+    ],
+    [
+      450,
+      325
+    ],
+    [
+      500,
+      325
+    ],
+    [
+      550,
+      325
+    ]
+  ],
+  "base_station_theta_c_lim_deg": [
+    0,
+    360
+  ],
+  "base_station_field_range_meters": [
+    [
+      0,
+      0
+    ],
+    [
+      1000,
+      200
+    ]
+  ],
+  "mobile_station_field_range_meters": [
+    [
+      0,
+      200
+    ],
+    [
+      1000,
+      1000
+    ]
+  ],
+  "antenna_count_limit": [
+    512,
+    512,
+    512
+  ],
+  "base_station_antenna_counts": [
+    1,
+    4,
+    2
+  ],
+  "base_station_power_range_dBm": [
+    -30,
+    30
+  ],
+  "base_station_scan_angle_range_deg": [
+    -90,
+    90
+  ],
+  "antenna_spacing": [
+    0.0584942084942085,
+    0.07081853281853283,
+    0.08050193050193051
+  ],
+  "antenna_dims": [
+    0.2,
+    0.4
+  ],
+  "base_station_power_dBm_lut": [
+    [
+      16,
+      10,
+      14
+    ],
+    [
+      15,
+      11,
+      15
+    ],
+    [
+      16,
+      10,
+      14
+    ],
+    [
+      15,
+      9,
+      15
+    ],
+    [
+      14,
+      10,
+      16
+    ]
+  ],
+  "base_station_scan_alpha_deg_lut": [
+    [
+      77.023474,
+      -35.001049,
+      34.455826
+    ],
+    [
+      22.498675,
+      -78.738046,
+      -19.499839
+    ],
+    [
+      76.182967,
+      41.736841,
+      86.435586
+    ],
+    [
+      53.113649,
+      8.126764,
+      53.242172
+    ],
+    [
+      45.172459,
+      90,
+      -8.936809
+    ]
+  ],
+  "base_to_mobile_station_id_selection_lut": [
+    [
+      2,
+      3,
+      11
+    ],
+    [
+      7,
+      13,
+      5
+    ],
+    [
+      9,
+      4,
+      6
+    ],
+    [
+      8,
+      14,
+      12
+    ],
+    [
+      1,
+      15,
+      10
+    ]
+  ]
+}
+
+Computed timeslots: 5
+Output directory: C:\Users\Obhi\Downloads\projects\Linear-Phased-Array\build\scenario-search-multiband\results-n41-seed43-75min\airfield_n41_20mhz\runs\020488-confirmation
+[2026-12-05 00:11:09.943] [info] Antenna Numerical Re-init
+[2026-12-05 00:11:09.943] [info] Antenna Numerical Re-init
+[2026-12-05 00:11:09.943] [info] Antenna Numerical Re-init
+[2026-12-05 00:11:09.943] [info] Initializating 3 transmitters for simulation
+[2026-12-05 00:11:09.943] [info] Antenna Numerical update
+[2026-12-05 00:11:09.943] [info] Antenna Numerical update
+[2026-12-05 00:11:09.943] [info] Antenna Numerical update
+[2026-12-05 00:11:09.943] [info] Initializating 3 transmitters for simulation
+[2026-12-05 00:11:09.943] [info] Antenna Numerical update
+[2026-12-05 00:11:09.943] [info] Antenna Numerical update
+[2026-12-05 00:11:09.943] [info] Antenna Numerical update
+[2026-12-05 00:11:09.943] [info] Initializating 3 transmitters for simulation
+[2026-12-05 00:11:09.943] [info] Antenna Numerical update
+[2026-12-05 00:11:09.943] [info] Antenna Numerical update
+[2026-12-05 00:11:09.943] [info] Antenna Numerical update
+[2026-12-05 00:11:09.943] [info] Initializating 3 transmitters for simulation
+[2026-12-05 00:11:09.943] [info] Antenna Numerical update
+[2026-12-05 00:11:09.943] [info] Antenna Numerical update
+[2026-12-05 00:11:09.943] [info] Antenna Numerical update
+[2026-12-05 00:11:09.943] [info] Initializating 3 transmitters for simulation
+[2026-12-05 00:11:09.943] [info] Antenna Numerical update
+[2026-12-05 00:11:09.943] [info] Antenna Numerical update
+[2026-12-05 00:11:09.943] [info] Antenna Numerical update
+timeslot: 0	TX:2->RX:10	power: 14.00	alpha: 34.46	TX_placement: { 737,195 }	RX_placement: { 650,600 }	sinr: 35.27 dB
+timeslot: 3	TX:2->RX:11	power: 15.00	alpha: 53.24	TX_placement: { 737,195 }	RX_placement: { 750,600 }	sinr: 26.67 dB
+timeslot: 1	TX:0->RX:6	power: 15.00	alpha: 22.50	TX_placement: { 33,196 }	RX_placement: { 250,600 }	sinr: 26.45 dB
+timeslot: 0	TX:1->RX:2	power: 10.00	alpha: -35.00	TX_placement: { 477,199 }	RX_placement: { 450,500 }	sinr: 23.67 dB
+timeslot: 4	TX:0->RX:0	power: 14.00	alpha: 45.17	TX_placement: { 33,196 }	RX_placement: { 250,500 }	sinr: 23.45 dB
+timeslot: 3	TX:1->RX:13	power: 9.00	alpha: 8.13	TX_placement: { 477,199 }	RX_placement: { 500,325 }	sinr: 23.05 dB
+timeslot: 1	TX:2->RX:4	power: 15.00	alpha: -19.50	TX_placement: { 737,195 }	RX_placement: { 650,500 }	sinr: 21.96 dB
+timeslot: 2	TX:0->RX:8	power: 16.00	alpha: 76.18	TX_placement: { 33,196 }	RX_placement: { 450,600 }	sinr: 21.81 dB
+timeslot: 0	TX:0->RX:1	power: 16.00	alpha: 77.02	TX_placement: { 33,196 }	RX_placement: { 350,500 }	sinr: 21.76 dB
+timeslot: 2	TX:2->RX:5	power: 14.00	alpha: 86.44	TX_placement: { 737,195 }	RX_placement: { 750,500 }	sinr: 21.76 dB
+timeslot: 1	TX:1->RX:12	power: 11.00	alpha: -78.74	TX_placement: { 477,199 }	RX_placement: { 450,325 }	sinr: 21.24 dB
+timeslot: 2	TX:1->RX:3	power: 10.00	alpha: 41.74	TX_placement: { 477,199 }	RX_placement: { 550,500 }	sinr: 20.65 dB
+timeslot: 4	TX:1->RX:14	power: 10.00	alpha: 90.00	TX_placement: { 477,199 }	RX_placement: { 550,325 }	sinr: 20.49 dB
+timeslot: 3	TX:0->RX:7	power: 15.00	alpha: 53.11	TX_placement: { 33,196 }	RX_placement: { 350,600 }	sinr: 20.38 dB
+timeslot: 4	TX:2->RX:9	power: 16.00	alpha: -8.94	TX_placement: { 737,195 }	RX_placement: { 550,600 }	sinr: 20.33 dB
