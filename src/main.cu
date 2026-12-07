@@ -42,7 +42,7 @@ int main(int argc, char** argv, char** envp)
     cout << "arguments as follows:\n" << "-----------------------" << endl;
     args.print();
 
-    Logger logger(args.get_input_filename(), args.output_dir);
+    Logger logger(args.get_json_filename(), args.output_dir);
     Simulator sim(args, logger);
 
 
@@ -53,10 +53,12 @@ int main(int argc, char** argv, char** envp)
     sim.sim_print();
 
     /* run the gui and the render loop until user exits */
-    sim.gui_run();
+    if (args.gui)
+        sim.gui_run();
 
     /* print a snapshot of the gui window */
-    sim.gui_print();
+    if (args.plot)
+        sim.gui_print();
 
     wificuda::gpu_teardown();
     close(logger);
