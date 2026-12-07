@@ -1,0 +1,1193 @@
+PID: 6380
+init args
+args built
+[2026-12-04 13:00:16.672] [info] 20261204_130016: arguments as follows:
+-----------------------
+Input JSON (before unit conversion): C:\Users\Obhi\Downloads\projects\Linear-Phased-Array\cpu-debug-win3\scenario-search-multiband\results-n78-seed43-75min\sierra_nevada_mountains_n78_100mhz\runs\037355-confirmation\input.json
+{
+  "timeslot": 0,
+  "area": [
+    3600,
+    3100
+  ],
+  "plot": false,
+  "gui": false,
+  "frequency": 3500000000,
+  "bandwidth": 100000000,
+  "symbolrate": 3840000.0,
+  "blockpersymbol": 768,
+  "antenna_height": 200,
+  "ms_grx_dB": -2,
+  "system_noise_dB": 5,
+  "mobile_stations": 100,
+  "base_stations": 4,
+  "sinr_limit_dB": 20,
+  "base_station_theta_c": [
+    128.621216,
+    46.311876,
+    84.640569,
+    322.765167
+  ],
+  "base_station_location": [
+    [
+      3564,
+      585
+    ],
+    [
+      451,
+      0
+    ],
+    [
+      1664,
+      210
+    ],
+    [
+      1005,
+      2918
+    ]
+  ],
+  "mobile_station_location": [
+    [
+      1224,
+      1051
+    ],
+    [
+      1397,
+      1051
+    ],
+    [
+      1570,
+      1051
+    ],
+    [
+      1743,
+      1051
+    ],
+    [
+      1916,
+      1051
+    ],
+    [
+      2089,
+      1051
+    ],
+    [
+      2262,
+      1051
+    ],
+    [
+      2435,
+      1051
+    ],
+    [
+      2608,
+      1051
+    ],
+    [
+      2781,
+      1051
+    ],
+    [
+      2954,
+      1051
+    ],
+    [
+      3127,
+      1051
+    ],
+    [
+      3300,
+      1051
+    ],
+    [
+      1310,
+      1201
+    ],
+    [
+      1484,
+      1201
+    ],
+    [
+      1656,
+      1201
+    ],
+    [
+      1830,
+      1201
+    ],
+    [
+      2002,
+      1201
+    ],
+    [
+      2176,
+      1201
+    ],
+    [
+      2348,
+      1201
+    ],
+    [
+      2522,
+      1201
+    ],
+    [
+      2694,
+      1201
+    ],
+    [
+      2868,
+      1201
+    ],
+    [
+      3040,
+      1201
+    ],
+    [
+      3214,
+      1201
+    ],
+    [
+      1397,
+      1351
+    ],
+    [
+      1570,
+      1351
+    ],
+    [
+      1743,
+      1351
+    ],
+    [
+      1916,
+      1351
+    ],
+    [
+      2089,
+      1351
+    ],
+    [
+      2262,
+      1351
+    ],
+    [
+      2435,
+      1351
+    ],
+    [
+      2608,
+      1351
+    ],
+    [
+      2781,
+      1351
+    ],
+    [
+      2954,
+      1351
+    ],
+    [
+      3127,
+      1351
+    ],
+    [
+      1310,
+      1500
+    ],
+    [
+      1484,
+      1500
+    ],
+    [
+      1656,
+      1500
+    ],
+    [
+      1830,
+      1500
+    ],
+    [
+      2002,
+      1500
+    ],
+    [
+      2176,
+      1500
+    ],
+    [
+      2348,
+      1500
+    ],
+    [
+      2522,
+      1500
+    ],
+    [
+      2694,
+      1500
+    ],
+    [
+      2868,
+      1500
+    ],
+    [
+      3040,
+      1500
+    ],
+    [
+      1397,
+      1650
+    ],
+    [
+      1570,
+      1650
+    ],
+    [
+      1743,
+      1650
+    ],
+    [
+      1916,
+      1650
+    ],
+    [
+      2089,
+      1650
+    ],
+    [
+      2262,
+      1650
+    ],
+    [
+      2435,
+      1650
+    ],
+    [
+      2608,
+      1650
+    ],
+    [
+      2781,
+      1650
+    ],
+    [
+      2954,
+      1650
+    ],
+    [
+      1484,
+      1800
+    ],
+    [
+      1656,
+      1800
+    ],
+    [
+      1830,
+      1800
+    ],
+    [
+      2002,
+      1800
+    ],
+    [
+      2176,
+      1800
+    ],
+    [
+      2348,
+      1800
+    ],
+    [
+      2522,
+      1800
+    ],
+    [
+      2694,
+      1800
+    ],
+    [
+      2868,
+      1800
+    ],
+    [
+      3040,
+      1800
+    ],
+    [
+      1570,
+      1950
+    ],
+    [
+      1743,
+      1950
+    ],
+    [
+      1916,
+      1950
+    ],
+    [
+      2089,
+      1950
+    ],
+    [
+      2262,
+      1950
+    ],
+    [
+      2435,
+      1950
+    ],
+    [
+      2608,
+      1950
+    ],
+    [
+      2781,
+      1950
+    ],
+    [
+      2954,
+      1950
+    ],
+    [
+      1830,
+      2100
+    ],
+    [
+      2002,
+      2100
+    ],
+    [
+      2176,
+      2100
+    ],
+    [
+      2348,
+      2100
+    ],
+    [
+      2522,
+      2100
+    ],
+    [
+      2694,
+      2100
+    ],
+    [
+      2868,
+      2100
+    ],
+    [
+      1916,
+      2250
+    ],
+    [
+      2089,
+      2250
+    ],
+    [
+      2262,
+      2250
+    ],
+    [
+      2435,
+      2250
+    ],
+    [
+      2608,
+      2250
+    ],
+    [
+      2781,
+      2250
+    ],
+    [
+      2002,
+      2399
+    ],
+    [
+      2176,
+      2399
+    ],
+    [
+      2348,
+      2399
+    ],
+    [
+      2522,
+      2399
+    ],
+    [
+      2694,
+      2399
+    ],
+    [
+      2262,
+      2549
+    ],
+    [
+      2435,
+      2549
+    ],
+    [
+      2608,
+      2549
+    ],
+    [
+      2348,
+      2699
+    ],
+    [
+      2522,
+      2699
+    ],
+    [
+      2435,
+      2849
+    ]
+  ],
+  "base_station_theta_c_lim_deg": [
+    0,
+    360
+  ],
+  "base_station_field_range_meters": [
+    [
+      0,
+      0
+    ],
+    [
+      3600,
+      3100
+    ]
+  ],
+  "mobile_station_field_range_meters": [
+    [
+      1224,
+      1051
+    ],
+    [
+      3300,
+      2849
+    ]
+  ],
+  "antenna_count_limit": [
+    512,
+    512,
+    512,
+    512
+  ],
+  "base_station_antenna_counts": [
+    48,
+    264,
+    126,
+    127
+  ],
+  "base_station_power_range_dBm": [
+    -30,
+    30
+  ],
+  "base_station_scan_angle_range_deg": [
+    -90,
+    90
+  ],
+  "antenna_spacing": [
+    0.04051400497623885,
+    0.02955831511767475,
+    0.05794877112479982,
+    0.04011841983535551
+  ],
+  "antenna_dims": [
+    0.2,
+    0.4
+  ],
+  "base_station_power_dBm_lut": [
+    [
+      23,
+      18,
+      23,
+      23
+    ],
+    [
+      24,
+      17,
+      24,
+      22
+    ],
+    [
+      23,
+      18,
+      23,
+      23
+    ],
+    [
+      24,
+      17,
+      24,
+      22
+    ],
+    [
+      23,
+      16,
+      23,
+      23
+    ],
+    [
+      22,
+      17,
+      24,
+      24
+    ],
+    [
+      21,
+      18,
+      25,
+      23
+    ],
+    [
+      20,
+      19,
+      26,
+      22
+    ],
+    [
+      19,
+      20,
+      27,
+      23
+    ],
+    [
+      20,
+      21,
+      26,
+      22
+    ],
+    [
+      21,
+      20,
+      25,
+      23
+    ],
+    [
+      22,
+      19,
+      24,
+      22
+    ],
+    [
+      21,
+      18,
+      25,
+      21
+    ],
+    [
+      22,
+      17,
+      26,
+      20
+    ],
+    [
+      23,
+      16,
+      27,
+      19
+    ],
+    [
+      22,
+      17,
+      28,
+      18
+    ],
+    [
+      23,
+      18,
+      29,
+      19
+    ],
+    [
+      22,
+      19,
+      30,
+      20
+    ],
+    [
+      23,
+      20,
+      29,
+      19
+    ],
+    [
+      24,
+      21,
+      28,
+      20
+    ],
+    [
+      23,
+      22,
+      27,
+      21
+    ],
+    [
+      24,
+      23,
+      26,
+      22
+    ],
+    [
+      23,
+      22,
+      25,
+      23
+    ],
+    [
+      22,
+      21,
+      24,
+      22
+    ],
+    [
+      23,
+      22,
+      23,
+      21
+    ]
+  ],
+  "base_station_scan_alpha_deg_lut": [
+    [
+      26.077176,
+      34.639218,
+      -49.847111,
+      1.072179
+    ],
+    [
+      -13.467015,
+      -15.890505,
+      30.061306,
+      64.6261
+    ],
+    [
+      -23.827553,
+      -4.945336,
+      17.612231,
+      -60.040476
+    ],
+    [
+      26.085981,
+      -22.443188,
+      -85.720263,
+      87.178503
+    ],
+    [
+      -37.336769,
+      -12.530354,
+      68.26378,
+      -2.325127
+    ],
+    [
+      -49.707166,
+      16.143677,
+      12.234139,
+      -38.852602
+    ],
+    [
+      -9.770128,
+      13.807255,
+      -5.941049,
+      0.349719
+    ],
+    [
+      41.01207,
+      -9.281142,
+      -66.529333,
+      32.26487
+    ],
+    [
+      25.897756,
+      24.676219,
+      -56.002618,
+      19.174246
+    ],
+    [
+      44.876987,
+      -3.678365,
+      14.511439,
+      24.137885
+    ],
+    [
+      25.908285,
+      -20.583241,
+      39.427913,
+      54.339514
+    ],
+    [
+      -5.925428,
+      -17.522975,
+      46.133977,
+      30.366296
+    ],
+    [
+      0.265324,
+      18.478043,
+      -49.509281,
+      44.868513
+    ],
+    [
+      -18.036837,
+      17.229723,
+      -65.672327,
+      5.56829
+    ],
+    [
+      -20.759458,
+      -13.476493,
+      -77.347815,
+      44.505629
+    ],
+    [
+      4.046236,
+      -1.327953,
+      66.764587,
+      7.47124
+    ],
+    [
+      26.097672,
+      14.691786,
+      89.004605,
+      18.895507
+    ],
+    [
+      -29.816223,
+      -8.776646,
+      8.340309,
+      -46.743447
+    ],
+    [
+      36.487838,
+      9.086192,
+      -24.235262,
+      8.173213
+    ],
+    [
+      -59.7111,
+      43.139751,
+      19.378686,
+      -26.069174
+    ],
+    [
+      -28.661945,
+      -10.513236,
+      -9.324799,
+      6.270534
+    ],
+    [
+      42.725102,
+      -16.490918,
+      61.086738,
+      35.717981
+    ],
+    [
+      6.821277,
+      20.680119,
+      -24.688333,
+      -48.200416
+    ],
+    [
+      -5.240667,
+      -18.515231,
+      47.778044,
+      23.493316
+    ],
+    [
+      -26.635591,
+      3.914752,
+      69.510138,
+      42.852614
+    ]
+  ],
+  "base_to_mobile_station_id_selection_lut": [
+    [
+      66,
+      21,
+      58,
+      72
+    ],
+    [
+      12,
+      1,
+      29,
+      59
+    ],
+    [
+      54,
+      87,
+      17,
+      95
+    ],
+    [
+      57,
+      77,
+      37,
+      4
+    ],
+    [
+      33,
+      96,
+      42,
+      36
+    ],
+    [
+      68,
+      65,
+      70,
+      91
+    ],
+    [
+      55,
+      75,
+      28,
+      25
+    ],
+    [
+      83,
+      79,
+      48,
+      61
+    ],
+    [
+      82,
+      19,
+      38,
+      11
+    ],
+    [
+      67,
+      2,
+      90,
+      22
+    ],
+    [
+      88,
+      49,
+      41,
+      7
+    ],
+    [
+      64,
+      14,
+      100,
+      32
+    ],
+    [
+      35,
+      18,
+      3,
+      69
+    ],
+    [
+      84,
+      43,
+      15,
+      13
+    ],
+    [
+      34,
+      60,
+      26,
+      8
+    ],
+    [
+      46,
+      94,
+      93,
+      63
+    ],
+    [
+      47,
+      30,
+      6,
+      62
+    ],
+    [
+      44,
+      27,
+      40,
+      92
+    ],
+    [
+      99,
+      74,
+      39,
+      45
+    ],
+    [
+      10,
+      9,
+      51,
+      81
+    ],
+    [
+      23,
+      86,
+      50,
+      78
+    ],
+    [
+      76,
+      85,
+      80,
+      52
+    ],
+    [
+      56,
+      31,
+      16,
+      89
+    ],
+    [
+      24,
+      98,
+      5,
+      53
+    ],
+    [
+      71,
+      73,
+      97,
+      20
+    ]
+  ]
+}
+
+Computed timeslots: 25
+Output directory: C:\Users\Obhi\Downloads\projects\Linear-Phased-Array\cpu-debug-win3\scenario-search-multiband\results-n78-seed43-75min\sierra_nevada_mountains_n78_100mhz\runs\037355-confirmation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical Re-init
+[2026-12-04 13:00:16.674] [info] Antenna Numerical Re-init
+[2026-12-04 13:00:16.674] [info] Antenna Numerical Re-init
+[2026-12-04 13:00:16.674] [info] Antenna Numerical Re-init
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.674] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.674] [info] Antenna Numerical update
+[2026-12-04 13:00:16.675] [info] Antenna Numerical update
+[2026-12-04 13:00:16.675] [info] Antenna Numerical update
+[2026-12-04 13:00:16.675] [info] Antenna Numerical update
+[2026-12-04 13:00:16.675] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.675] [info] Antenna Numerical update
+[2026-12-04 13:00:16.675] [info] Antenna Numerical update
+[2026-12-04 13:00:16.675] [info] Antenna Numerical update
+[2026-12-04 13:00:16.675] [info] Antenna Numerical update
+[2026-12-04 13:00:16.675] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.675] [info] Antenna Numerical update
+[2026-12-04 13:00:16.675] [info] Antenna Numerical update
+[2026-12-04 13:00:16.675] [info] Antenna Numerical update
+[2026-12-04 13:00:16.675] [info] Antenna Numerical update
+[2026-12-04 13:00:16.675] [info] Initializating 4 transmitters for simulation
+[2026-12-04 13:00:16.675] [info] Antenna Numerical update
+[2026-12-04 13:00:16.675] [info] Antenna Numerical update
+[2026-12-04 13:00:16.675] [info] Antenna Numerical update
+[2026-12-04 13:00:16.675] [info] Antenna Numerical update
+timeslot: 2	TX:2->RX:16	power: 23.00	alpha: 17.61	TX_placement: { 1664,210 }	RX_placement: { 1830,1201 }	sinr: 46.90 dB
+timeslot: 6	TX:2->RX:27	power: 25.00	alpha: -5.94	TX_placement: { 1664,210 }	RX_placement: { 1743,1351 }	sinr: 46.58 dB
+timeslot: 22	TX:2->RX:15	power: 25.00	alpha: -24.69	TX_placement: { 1664,210 }	RX_placement: { 1656,1201 }	sinr: 45.81 dB
+timeslot: 9	TX:1->RX:1	power: 21.00	alpha: -3.68	TX_placement: { 451,0 }	RX_placement: { 1397,1051 }	sinr: 45.44 dB
+timeslot: 1	TX:0->RX:11	power: 24.00	alpha: -13.47	TX_placement: { 3564,585 }	RX_placement: { 3127,1051 }	sinr: 43.76 dB
+timeslot: 23	TX:2->RX:4	power: 24.00	alpha: 47.78	TX_placement: { 1664,210 }	RX_placement: { 1916,1051 }	sinr: 42.69 dB
+timeslot: 18	TX:2->RX:38	power: 29.00	alpha: -24.24	TX_placement: { 1664,210 }	RX_placement: { 1656,1500 }	sinr: 41.69 dB
+timeslot: 11	TX:1->RX:13	power: 19.00	alpha: -17.52	TX_placement: { 451,0 }	RX_placement: { 1310,1201 }	sinr: 41.57 dB
+timeslot: 1	TX:1->RX:0	power: 17.00	alpha: -15.89	TX_placement: { 451,0 }	RX_placement: { 1224,1051 }	sinr: 41.34 dB
+timeslot: 8	TX:2->RX:37	power: 27.00	alpha: -56.00	TX_placement: { 1664,210 }	RX_placement: { 1484,1500 }	sinr: 41.28 dB
+timeslot: 3	TX:0->RX:56	power: 24.00	alpha: 26.09	TX_placement: { 3564,585 }	RX_placement: { 2954,1650 }	sinr: 40.48 dB
+timeslot: 7	TX:2->RX:47	power: 26.00	alpha: -66.53	TX_placement: { 1664,210 }	RX_placement: { 1397,1650 }	sinr: 40.34 dB
+timeslot: 0	TX:2->RX:57	power: 23.00	alpha: -49.85	TX_placement: { 1664,210 }	RX_placement: { 1484,1800 }	sinr: 39.75 dB
+timeslot: 22	TX:1->RX:30	power: 22.00	alpha: 20.68	TX_placement: { 451,0 }	RX_placement: { 2262,1351 }	sinr: 38.94 dB
+timeslot: 12	TX:0->RX:34	power: 21.00	alpha: 0.27	TX_placement: { 3564,585 }	RX_placement: { 2954,1351 }	sinr: 37.97 dB
+timeslot: 16	TX:0->RX:46	power: 23.00	alpha: 26.10	TX_placement: { 3564,585 }	RX_placement: { 3040,1500 }	sinr: 37.96 dB
+timeslot: 16	TX:1->RX:29	power: 18.00	alpha: 14.69	TX_placement: { 451,0 }	RX_placement: { 2089,1351 }	sinr: 37.68 dB
+timeslot: 8	TX:1->RX:18	power: 20.00	alpha: 24.68	TX_placement: { 451,0 }	RX_placement: { 2176,1201 }	sinr: 37.57 dB
+timeslot: 8	TX:3->RX:10	power: 23.00	alpha: 19.17	TX_placement: { 1005,2918 }	RX_placement: { 2954,1051 }	sinr: 37.42 dB
+timeslot: 13	TX:2->RX:14	power: 26.00	alpha: -65.67	TX_placement: { 1664,210 }	RX_placement: { 1484,1201 }	sinr: 37.25 dB
+timeslot: 17	TX:2->RX:39	power: 30.00	alpha: 8.34	TX_placement: { 1664,210 }	RX_placement: { 1830,1500 }	sinr: 36.66 dB
+timeslot: 11	TX:3->RX:31	power: 22.00	alpha: 30.37	TX_placement: { 1005,2918 }	RX_placement: { 2435,1351 }	sinr: 36.57 dB
+timeslot: 14	TX:0->RX:33	power: 23.00	alpha: -20.76	TX_placement: { 3564,585 }	RX_placement: { 2781,1351 }	sinr: 35.97 dB
+timeslot: 12	TX:1->RX:17	power: 18.00	alpha: 18.48	TX_placement: { 451,0 }	RX_placement: { 2002,1201 }	sinr: 35.82 dB
+timeslot: 5	TX:2->RX:69	power: 24.00	alpha: 12.23	TX_placement: { 1664,210 }	RX_placement: { 1916,1950 }	sinr: 35.25 dB
+timeslot: 13	TX:3->RX:12	power: 20.00	alpha: 5.57	TX_placement: { 1005,2918 }	RX_placement: { 3300,1051 }	sinr: 34.95 dB
+timeslot: 12	TX:2->RX:2	power: 25.00	alpha: -49.51	TX_placement: { 1664,210 }	RX_placement: { 1570,1051 }	sinr: 34.63 dB
+timeslot: 9	TX:3->RX:21	power: 22.00	alpha: 24.14	TX_placement: { 1005,2918 }	RX_placement: { 2694,1201 }	sinr: 34.56 dB
+timeslot: 10	TX:1->RX:48	power: 20.00	alpha: -20.58	TX_placement: { 451,0 }	RX_placement: { 1570,1650 }	sinr: 33.96 dB
+timeslot: 2	TX:0->RX:53	power: 23.00	alpha: -23.83	TX_placement: { 3564,585 }	RX_placement: { 2435,1650 }	sinr: 33.48 dB
+timeslot: 16	TX:2->RX:5	power: 29.00	alpha: 89.00	TX_placement: { 1664,210 }	RX_placement: { 2089,1051 }	sinr: 33.40 dB
+timeslot: 17	TX:0->RX:43	power: 22.00	alpha: -29.82	TX_placement: { 3564,585 }	RX_placement: { 2522,1500 }	sinr: 33.28 dB
+timeslot: 9	TX:2->RX:89	power: 26.00	alpha: 14.51	TX_placement: { 1664,210 }	RX_placement: { 2002,2399 }	sinr: 33.23 dB
+timeslot: 23	TX:0->RX:23	power: 22.00	alpha: -5.24	TX_placement: { 3564,585 }	RX_placement: { 3040,1201 }	sinr: 33.04 dB
+timeslot: 21	TX:3->RX:51	power: 22.00	alpha: 35.72	TX_placement: { 1005,2918 }	RX_placement: { 2089,1650 }	sinr: 32.09 dB
+timeslot: 24	TX:3->RX:19	power: 21.00	alpha: 42.85	TX_placement: { 1005,2918 }	RX_placement: { 2348,1201 }	sinr: 32.08 dB
+timeslot: 0	TX:0->RX:65	power: 23.00	alpha: 26.08	TX_placement: { 3564,585 }	RX_placement: { 2868,1800 }	sinr: 31.51 dB
+timeslot: 19	TX:2->RX:50	power: 28.00	alpha: 19.38	TX_placement: { 1664,210 }	RX_placement: { 1916,1650 }	sinr: 31.32 dB
+timeslot: 14	TX:2->RX:25	power: 27.00	alpha: -77.35	TX_placement: { 1664,210 }	RX_placement: { 1397,1351 }	sinr: 31.24 dB
+timeslot: 23	TX:3->RX:52	power: 22.00	alpha: 23.49	TX_placement: { 1005,2918 }	RX_placement: { 2262,1650 }	sinr: 31.18 dB
+timeslot: 21	TX:0->RX:75	power: 24.00	alpha: 42.73	TX_placement: { 3564,585 }	RX_placement: { 2954,1950 }	sinr: 31.13 dB
+timeslot: 4	TX:0->RX:32	power: 23.00	alpha: -37.34	TX_placement: { 3564,585 }	RX_placement: { 2608,1351 }	sinr: 30.51 dB
+timeslot: 0	TX:3->RX:71	power: 23.00	alpha: 1.07	TX_placement: { 1005,2918 }	RX_placement: { 2262,1950 }	sinr: 30.47 dB
+timeslot: 5	TX:3->RX:90	power: 24.00	alpha: -38.85	TX_placement: { 1005,2918 }	RX_placement: { 2176,2399 }	sinr: 30.29 dB
+timeslot: 4	TX:2->RX:41	power: 23.00	alpha: 68.26	TX_placement: { 1664,210 }	RX_placement: { 2176,1500 }	sinr: 30.27 dB
+timeslot: 17	TX:1->RX:26	power: 19.00	alpha: -8.78	TX_placement: { 451,0 }	RX_placement: { 1570,1351 }	sinr: 30.12 dB
+timeslot: 20	TX:1->RX:85	power: 22.00	alpha: -10.51	TX_placement: { 451,0 }	RX_placement: { 2262,2250 }	sinr: 29.95 dB
+timeslot: 21	TX:1->RX:84	power: 23.00	alpha: -16.49	TX_placement: { 451,0 }	RX_placement: { 2089,2250 }	sinr: 29.47 dB
+timeslot: 7	TX:1->RX:78	power: 19.00	alpha: -9.28	TX_placement: { 451,0 }	RX_placement: { 2176,2100 }	sinr: 29.21 dB
+timeslot: 10	TX:2->RX:40	power: 25.00	alpha: 39.43	TX_placement: { 1664,210 }	RX_placement: { 2002,1500 }	sinr: 29.12 dB
+timeslot: 10	TX:3->RX:6	power: 23.00	alpha: 54.34	TX_placement: { 1005,2918 }	RX_placement: { 2262,1051 }	sinr: 29.03 dB
+timeslot: 10	TX:0->RX:87	power: 21.00	alpha: 25.91	TX_placement: { 3564,585 }	RX_placement: { 2608,2250 }	sinr: 29.02 dB
+timeslot: 14	TX:3->RX:7	power: 19.00	alpha: 44.51	TX_placement: { 1005,2918 }	RX_placement: { 2435,1051 }	sinr: 28.44 dB
+timeslot: 9	TX:0->RX:66	power: 20.00	alpha: 44.88	TX_placement: { 3564,585 }	RX_placement: { 3040,1800 }	sinr: 28.16 dB
+timeslot: 19	TX:3->RX:80	power: 20.00	alpha: -26.07	TX_placement: { 1005,2918 }	RX_placement: { 2522,2100 }	sinr: 27.94 dB
+timeslot: 11	TX:0->RX:63	power: 22.00	alpha: -5.93	TX_placement: { 3564,585 }	RX_placement: { 2522,1800 }	sinr: 27.84 dB
+timeslot: 6	TX:0->RX:54	power: 21.00	alpha: -9.77	TX_placement: { 3564,585 }	RX_placement: { 2608,1650 }	sinr: 27.45 dB
+timeslot: 8	TX:0->RX:81	power: 19.00	alpha: 25.90	TX_placement: { 3564,585 }	RX_placement: { 2694,2100 }	sinr: 27.41 dB
+timeslot: 12	TX:3->RX:68	power: 21.00	alpha: 44.87	TX_placement: { 1005,2918 }	RX_placement: { 1743,1950 }	sinr: 27.30 dB
+timeslot: 7	TX:0->RX:82	power: 20.00	alpha: 41.01	TX_placement: { 3564,585 }	RX_placement: { 2868,2100 }	sinr: 27.26 dB
+timeslot: 18	TX:3->RX:44	power: 19.00	alpha: 8.17	TX_placement: { 1005,2918 }	RX_placement: { 2694,1500 }	sinr: 26.83 dB
+timeslot: 14	TX:1->RX:59	power: 16.00	alpha: -13.48	TX_placement: { 451,0 }	RX_placement: { 1830,1800 }	sinr: 26.79 dB
+timeslot: 19	TX:1->RX:8	power: 21.00	alpha: 43.14	TX_placement: { 451,0 }	RX_placement: { 2608,1051 }	sinr: 26.45 dB
+timeslot: 18	TX:0->RX:98	power: 23.00	alpha: 36.49	TX_placement: { 3564,585 }	RX_placement: { 2522,2699 }	sinr: 26.05 dB
+timeslot: 13	TX:0->RX:83	power: 22.00	alpha: -18.04	TX_placement: { 3564,585 }	RX_placement: { 1916,2250 }	sinr: 25.97 dB
+timeslot: 24	TX:1->RX:72	power: 22.00	alpha: 3.91	TX_placement: { 451,0 }	RX_placement: { 2435,1950 }	sinr: 25.91 dB
+timeslot: 6	TX:1->RX:74	power: 18.00	alpha: 13.81	TX_placement: { 451,0 }	RX_placement: { 2781,1950 }	sinr: 25.79 dB
+timeslot: 20	TX:0->RX:22	power: 23.00	alpha: -28.66	TX_placement: { 3564,585 }	RX_placement: { 2868,1201 }	sinr: 25.48 dB
+timeslot: 23	TX:1->RX:97	power: 21.00	alpha: -18.52	TX_placement: { 451,0 }	RX_placement: { 2348,2699 }	sinr: 25.44 dB
+timeslot: 0	TX:1->RX:20	power: 18.00	alpha: 34.64	TX_placement: { 451,0 }	RX_placement: { 2522,1201 }	sinr: 25.00 dB
+timeslot: 20	TX:3->RX:77	power: 21.00	alpha: 6.27	TX_placement: { 1005,2918 }	RX_placement: { 2002,2100 }	sinr: 24.90 dB
+timeslot: 2	TX:1->RX:86	power: 18.00	alpha: -4.95	TX_placement: { 451,0 }	RX_placement: { 2435,2250 }	sinr: 24.81 dB
+timeslot: 4	TX:1->RX:95	power: 16.00	alpha: -12.53	TX_placement: { 451,0 }	RX_placement: { 2435,2549 }	sinr: 24.69 dB
+timeslot: 4	TX:3->RX:35	power: 23.00	alpha: -2.33	TX_placement: { 1005,2918 }	RX_placement: { 3127,1351 }	sinr: 24.64 dB
+timeslot: 16	TX:3->RX:61	power: 19.00	alpha: 18.90	TX_placement: { 1005,2918 }	RX_placement: { 2176,1800 }	sinr: 24.60 dB
+timeslot: 7	TX:3->RX:60	power: 22.00	alpha: 32.26	TX_placement: { 1005,2918 }	RX_placement: { 2002,1800 }	sinr: 24.58 dB
+timeslot: 3	TX:1->RX:76	power: 17.00	alpha: -22.44	TX_placement: { 451,0 }	RX_placement: { 1830,2100 }	sinr: 24.38 dB
+timeslot: 15	TX:0->RX:45	power: 22.00	alpha: 4.05	TX_placement: { 3564,585 }	RX_placement: { 2868,1500 }	sinr: 24.38 dB
+timeslot: 5	TX:1->RX:64	power: 17.00	alpha: 16.14	TX_placement: { 451,0 }	RX_placement: { 2694,1800 }	sinr: 24.38 dB
+timeslot: 19	TX:0->RX:9	power: 24.00	alpha: -59.71	TX_placement: { 3564,585 }	RX_placement: { 2781,1051 }	sinr: 24.37 dB
+timeslot: 17	TX:3->RX:91	power: 20.00	alpha: -46.74	TX_placement: { 1005,2918 }	RX_placement: { 2348,2399 }	sinr: 24.03 dB
+timeslot: 22	TX:0->RX:55	power: 23.00	alpha: 6.82	TX_placement: { 3564,585 }	RX_placement: { 2781,1650 }	sinr: 23.84 dB
+timeslot: 15	TX:2->RX:92	power: 28.00	alpha: 66.76	TX_placement: { 1664,210 }	RX_placement: { 2522,2399 }	sinr: 23.82 dB
+timeslot: 21	TX:2->RX:79	power: 26.00	alpha: 61.09	TX_placement: { 1664,210 }	RX_placement: { 2348,2100 }	sinr: 23.75 dB
+timeslot: 1	TX:2->RX:28	power: 24.00	alpha: 30.06	TX_placement: { 1664,210 }	RX_placement: { 1916,1351 }	sinr: 23.70 dB
+timeslot: 13	TX:1->RX:42	power: 17.00	alpha: 17.23	TX_placement: { 451,0 }	RX_placement: { 2348,1500 }	sinr: 23.33 dB
+timeslot: 3	TX:3->RX:3	power: 22.00	alpha: 87.18	TX_placement: { 1005,2918 }	RX_placement: { 1743,1051 }	sinr: 23.25 dB
+timeslot: 15	TX:1->RX:93	power: 17.00	alpha: -1.33	TX_placement: { 451,0 }	RX_placement: { 2694,2399 }	sinr: 23.02 dB
+timeslot: 6	TX:3->RX:24	power: 23.00	alpha: 0.35	TX_placement: { 1005,2918 }	RX_placement: { 3214,1201 }	sinr: 22.60 dB
+timeslot: 15	TX:3->RX:62	power: 18.00	alpha: 7.47	TX_placement: { 1005,2918 }	RX_placement: { 2348,1800 }	sinr: 21.89 dB
+timeslot: 22	TX:3->RX:88	power: 23.00	alpha: -48.20	TX_placement: { 1005,2918 }	RX_placement: { 2781,2250 }	sinr: 21.80 dB
+timeslot: 3	TX:2->RX:36	power: 24.00	alpha: -85.72	TX_placement: { 1664,210 }	RX_placement: { 1310,1500 }	sinr: 21.46 dB
+timeslot: 5	TX:0->RX:67	power: 22.00	alpha: -49.71	TX_placement: { 3564,585 }	RX_placement: { 1570,1950 }	sinr: 21.44 dB
+timeslot: 20	TX:2->RX:49	power: 27.00	alpha: -9.32	TX_placement: { 1664,210 }	RX_placement: { 1743,1650 }	sinr: 21.36 dB
+timeslot: 11	TX:2->RX:99	power: 24.00	alpha: 46.13	TX_placement: { 1664,210 }	RX_placement: { 2435,2849 }	sinr: 20.98 dB
+timeslot: 2	TX:3->RX:94	power: 23.00	alpha: -60.04	TX_placement: { 1005,2918 }	RX_placement: { 2262,2549 }	sinr: 20.73 dB
+timeslot: 24	TX:2->RX:96	power: 23.00	alpha: 69.51	TX_placement: { 1664,210 }	RX_placement: { 2608,2549 }	sinr: 20.59 dB
+timeslot: 24	TX:0->RX:70	power: 23.00	alpha: -26.64	TX_placement: { 3564,585 }	RX_placement: { 2089,1950 }	sinr: 20.59 dB
+timeslot: 1	TX:3->RX:58	power: 22.00	alpha: 64.63	TX_placement: { 1005,2918 }	RX_placement: { 1656,1800 }	sinr: 20.39 dB
+timeslot: 18	TX:1->RX:73	power: 20.00	alpha: 9.09	TX_placement: { 451,0 }	RX_placement: { 2608,1950 }	sinr: 20.00 dB
