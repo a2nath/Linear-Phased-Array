@@ -5,7 +5,7 @@ param([ValidateSet('Configure', 'Release', 'Debug', 'Help', 'HelpDebug', 'HelpRe
 $root = $PSScriptRoot
 if ([string]::IsNullOrWhiteSpace($BuildDir)) {
     $directoryName = if ($Mode -like '*Cpu*') { 'build-cpu-windows' } else { 'build-cuda-windows' }
-    $BuildDir = Join-Path $root 'build' $directoryName
+    $BuildDir = Join-Path (Join-Path $root 'build') $directoryName
 }
 $cmakeCommand = Get-Command cmake -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
 $cmake = if ($cmakeCommand) { $cmakeCommand.Source } else { 'C:\Program Files\CMake\bin\cmake.exe' }
@@ -14,7 +14,8 @@ if (-not (Test-Path -LiteralPath $cmake -PathType Leaf)) {
 }
 $toolkit = Join-Path $PSScriptRoot 'cuda-toolkit-12.9-windows'
 $build = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($BuildDir)
-$log = Join-Path $BuildDir "last_run.log"
+New-Item -ItemType Directory -Path $build -Force -ErrorAction Stop | Out-Null
+$log = Join-Path $build 'last_run.log'
 
 if ($Mode -eq 'Configure') {
     & $cmake --version
