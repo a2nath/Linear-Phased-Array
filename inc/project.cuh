@@ -305,6 +305,7 @@ struct GraphicsHelper
 	}
 
 	void render(cow_v& txlist,
+		const unsigned timeslot,
 		graphics::DataSync& sync,
 		const placement_v& mobile_stations_loc,
 		const double_v& lut_power_list,
@@ -329,6 +330,7 @@ struct GraphicsHelper
 		spdlog::info("Beginning Visualization from Initial TX states");
 
 		graphics::render(logger,
+			timeslot,
 			mobile_stations_loc,
 			init_states,
 			curr_states,
@@ -342,6 +344,7 @@ struct GraphicsHelper
 	}
 
 	void plot(cow_v& txlist,
+		const unsigned timeslot,
 		const placement_v& mobile_stations_loc,
 		const placement_v& base_stations_loc,
 		const double_v& bs_txpower,
@@ -378,7 +381,7 @@ struct GraphicsHelper
 
 		for (auto& state : curr_states)
 		{
-			graphics::save(griddata, ready_dbg_dBm_data, state.tx_idx);
+			graphics::save(logger, griddata, ready_dbg_dBm_data, timeslot, state.tx_idx);
 		}
 
 		spdlog::info("[1/2]\tPlot Saved");
@@ -389,7 +392,7 @@ struct GraphicsHelper
 
 		for (auto& state : curr_states)
 		{
-			graphics::save(griddata, ready_snr_dB_data, state.tx_idx);
+			graphics::save(logger, griddata, ready_snr_dB_data, timeslot, state.tx_idx);
 		}
 
 		spdlog::info("[2/2]\tPlot Saved");
@@ -501,11 +504,12 @@ struct SimulationHelper
 	{
 		pqueue.emplace(
 			timeslot_idx,
+			cows[bs_id].sid(),
 			cows[bs_id].getxPower(),
 			cows[bs_id].alpha(),
-			mx_location,
-			cows[bs_id].sid(),
+			cows[bs_id].getPosition(),
 			ms_id,
+			mx_location,
 			sinr);
 	}
 
@@ -666,6 +670,21 @@ class Simulator
 		}
 	}
 
+	/* Evaluate only the requested binding schedule, matching the CPU path. */
+	void run_a_slot()
+	{
+		simhelper->setup_tx();
+		std::vector<unsigned> selected_stations;
+		simhelper->get_bindings(selected_stations);
+		for (auto& cow : cows)
+		{
+			const unsigned bs_id = cow.sid();
+			const unsigned rx_id = selected_stations[bs_id];
+			const double sinr = calculate(stations[rx_id], bs_id);
+			simhelper->update_results(bs_id, rx_id, sinr, mobile_stations_loc[rx_id]);
+		}
+	}
+
 public:
 
 	/* run the simulation */
@@ -674,7 +693,7 @@ public:
 		/* setup the cows first such that the simulation is set with alphas and TX powers */
 		for (unsigned slot = 0; slot < timeslot_count; ++slot)
 		{
-			run_single_timelot();
+			run_a_slot();
 			simhelper->inc_timeslot(); // increment the timeslot to get the next parameters
 		}
 	}
@@ -696,7 +715,7 @@ public:
 
 		auto queue_thread = visuals.gui_change_detect(cows, sync);
 
-		visuals.render(cows, sync, mobile_stations_loc, init_ant_power, init_scan_angle);
+		visuals.render(cows, timeslot, sync, mobile_stations_loc, init_ant_power, init_scan_angle);
 
 		queue_thread.join();
 #endif
@@ -711,7 +730,7 @@ public:
 		simhelper->get_lut_tx_power(antenna_power);
 		simhelper->get_lut_scan_angle(scan_angles);
 
-		visuals.plot(cows, mobile_stations_loc, base_stations_loc, antenna_power, bs_theta_c, scan_angles);
+		visuals.plot(cows, timeslot, mobile_stations_loc, base_stations_loc, antenna_power, bs_theta_c, scan_angles);
 #endif
 	}
 
@@ -731,29 +750,29 @@ public:
 		bandwidth(args.bandwidth),
 		symrate(args.symrate),
 		blockspersym(args.blockspersym),
-		antenna_height(args.antenna_height),
+		antenna_height(args.bs_antenna_height),
 		mobile_station_count(args.mobile_station_count),
 		base_station_count(args.base_station_count),
 		timeslot_count(args.timeslots),
-		sinr_limit_linear(rf_math::log2lin(args.sinr_limit_dB)),
+		sinr_limit_linear(rf_math::log2lin(args.ms_sinr_limit_dB)),
 		bs_theta_c(rf_math::deg2rad(args.bs_theta_c)),
 		base_stations_loc(args.tx_loc.data),
 		mobile_stations_loc(args.rx_loc.data),
 		bs_panel_counts(args.bs_antenna_count),
-		power_range_dBm(args.power_range_dBm),
-		scan_angle_range(args.scan_angle_range),
-		antenna_spacing(args.antenna_spacing),
-		antenna_dims(args.antenna_dims),
+		power_range_dBm(args.bs_power_range_dBm),
+		scan_angle_range(args.bs_scan_angle_range_deg),
+		antenna_spacing(args.bs_antenna_spacing_m),
+		antenna_dims(args.bs_antenna_dims),
 		system_noise_factor_w(rf_math::dBm2watt(rf_math::getThermalSystemNoise(args.bandwidth, args.system_noise))),
 		visuals(ilogger, args.base_station_count, args.mobile_station_count,
 			args.field_size[0], args.field_size[1], system_noise_factor_w),
 		bs_tx_requested_power_watts(args.tx_powerlist().data),
 		bs_requested_scan_alpha_rad(args.tx_alphalist().data),
-		ms2bs_requested_bindings(args.ms_id_selections.binding_data)
+		ms2bs_requested_bindings(args.ms_id_selections.data)
 	{
 		setup(double_v(mobile_station_count, rf_math::log2lin(args.gain_gtrx)));
 
-		if (!args.nogui)
+		if (args.gui)
 		{
 			/* initialize the visual helper */
 			spdlog::info("Visualization enabled for field size "\
