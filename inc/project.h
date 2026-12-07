@@ -33,8 +33,8 @@ struct GraphicsHelper
 	state_v curr_states;
 	Bench btime;
 
-	bool verbose;
 	bool is_rendering;
+	bool verbose;
 
 	inline bool ready() const
 	{
@@ -127,6 +127,7 @@ struct GraphicsHelper
 		}
 	}
 
+	/* generate interference data from a TXs perspective */
 	void assign_generate_data_intf(const cow_v& txlist)
 	{
 		ready_snr_dB_data.assign(num_tx, double_v(known_height * known_width));
@@ -358,8 +359,8 @@ struct GraphicsHelper
 		{
 			ready_dbg_dBm_data.assign(num_tx, double_v(known_width * known_height));
 		}
-		generate_data_debug(txlist);
 
+		generate_data_debug(txlist);
 		griddata.reset_span(graphics::compute_colorspan(ready_dbg_dBm_data));
 		griddata.debug_mode = true;
 
@@ -373,8 +374,6 @@ struct GraphicsHelper
 
 		griddata.reset_span(graphics::compute_colorspan(ready_snr_dB_data));
 		griddata.debug_mode = false;
-
-
 
 		for (auto& state : curr_states)
 		{
@@ -696,6 +695,7 @@ public:
 	void gui_run()
 	{
 #ifdef GRAPHICS
+		curr_timeslot = 0;
 		double_v init_ant_power, init_scan_angle;
 
 		simhelper->get_lut_tx_power(init_ant_power);
